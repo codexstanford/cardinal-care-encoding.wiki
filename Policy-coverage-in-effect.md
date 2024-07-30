@@ -1,4 +1,4 @@
-# Coverage from the policy is in effect in the following circumstances.
+Coverage from the policy is in effect in the following circumstances.
 
 ## It starts
 * On the effective date of the policy (09/01/23) if all the following are true
