@@ -11,3 +11,5 @@ A disease defined by the failure to become pregnant:
 
 
 Note: No definition of infertility for a male with a female partner.
+
+Source: Page 116 of the Certificate of Coverage
