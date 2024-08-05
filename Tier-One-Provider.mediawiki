@@ -4,3 +4,4 @@ Providers in the following networks are Tier One in-network providers
 * Sutter Health/Palo Alto Medical Foundation. 
     * At least the providers [here](https://www.sutterhealth.org/pamf) are in-network.
     * Not yet sure if other Sutter Health providers are in-network.
+* Vaden may be a Tier One in-network provider.
