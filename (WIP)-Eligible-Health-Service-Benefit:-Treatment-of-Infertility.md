@@ -24,4 +24,8 @@ Treatment of Infertility EHS's fall into three categories:
     * To do surgery to treat the underlying medical cause of infertility. 
         * E.g. endometriosis surgery or varicocele surgery
 
+### Medical Necessity (WIP)
+(From CPB 0327)
+* Female Infertility
+* Male Infertility
 
