@@ -1,7 +1,7 @@
 This page explains coverage for the Treatment of Infertility benefit in the Cardinal Care policy.
 
 Sources: 
-* **6. Specific Conditions** of _Eligible health services and exclusions_ in the Certificate of Coverage. (Pages 62-65)
+* Section **6. Specific Conditions** of the _Eligible health services and exclusions_ section of the Certificate of Coverage. (Pages 62-65)
 * CPB 0327: Infertility
 
 
@@ -44,3 +44,19 @@ CPB 0327.I.B regards Male Infertility services that Aetna considers medically ne
     * Surgical correction of epididymal blockage for men with obstructive azoospermia
     * Transurethral resection of ejaculatory ducts (TURED) for obstruction of ejaculatory ducts
     * Orchiopexy
+
+
+# Comprehensive Infertility Services (WIP)
+### Corresponds to the following service/claim types in the Epilog encoding:
+* Ovulation induction cycle(s) with menotropins
+* Intrauterine Insemination
+
+### Conditions on coverage:
+* **Requires precertification**
+
+### Limits on coverage:
+
+
+
+
+### Medical Necessity
