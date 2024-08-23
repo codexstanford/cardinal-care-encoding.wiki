@@ -3,5 +3,5 @@ Providers in the following networks are Tier One in-network providers
 * Menlo Medical Clinic. Locations [here](https://stanfordhealthcare.org/directory/directory.html/&sp_clinics%7C%2Fmedical-clinics%2Fmenlo-medical-clinic.html%5EMenlo%20Medical%20Clinic#x1=sp_spec_care_clinic&q1=true&page=1&keyword_search=true).
 * Sutter Health/Palo Alto Medical Foundation. 
     * At least the providers [here](https://www.sutterhealth.org/pamf) are in-network.
-    * Not yet sure if other Sutter Health providers are in-network.
-* Vaden may be a Tier One in-network provider.
+    * Not entirely clear whether other Sutter Health providers are in-network.
+* Vaden is a Tier One in-network provider.
