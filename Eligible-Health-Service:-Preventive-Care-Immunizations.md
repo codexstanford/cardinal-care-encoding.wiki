@@ -7,9 +7,12 @@ Sources:
     * Report in 2023 revoking approval for old formulation and authorizing the updated 2023-2024 formulation: https://www.cdc.gov/mmwr/volumes/72/wr/mm7242e1.htm
     * Not Immunocompromised (Summary infographic): https://www.cdc.gov/vaccines/covid-19/downloads/COVID19-vaccination-recommendations-most-people.pdf
         * Though these guidelines say they are as of Apil 2024, they are equivalent to the guidelines in the table here, from September 2023: https://www.cdc.gov/mmwr/volumes/72/wr/mm7242e1.htm#T1_down
+        * Archived in the repo in case the page at the url above is updated. [Archived Version](https://github.com/codexstanford/cardinal-care-encoding/blob/main/External%20Guidelines/CDC%20ACIP/2024/COVID19-vaccination-recommendations-most-people.pdf)
     * Immunocompromised, moderately or severely (Summary infographic): https://www.cdc.gov/vaccines/covid-19/downloads/COVID19-vaccination-recommendations-immunocompromised.pdf
+        * Archived in the repo in case the page at the url above is updated. [Archived Version](https://github.com/codexstanford/cardinal-care-encoding/blob/main/External%20Guidelines/CDC%20ACIP/2024/COVID19-vaccination-recommendations-immunocompromised.pdf)
     * Top-level ACIP recommendations page for COVID-19 vaccine (this page has links to other sources above): https://www.cdc.gov/acip-recs/hcp/vaccine-specific/covid-19.html
 * Influenza age-related guidelines (as of 01/01/2024):
     * 2023-24 ACIP Summary for Flu Vaccination: https://www.cdc.gov/flu/professionals/acip/summary/summary-recommendations.htm
         * Four-page pdf of recommendations: https://www.cdc.gov/flu/pdf/professionals/acip/acip-2023-24-Summary-Flu-Vaccine-Recommendations.pdf
+            * Archived in the repo in case the page at the url above is updated. [Archived Version](https://github.com/codexstanford/cardinal-care-encoding/blob/main/External%20Guidelines/CDC%20ACIP/2024/acip-2023-24-Summary-Flu-Vaccine-Recommendations.pdf)
     * Top-level ACIP recommendations page for flu vaccine (this page has links to other sources above): https://www.cdc.gov/acip-recs/hcp/vaccine-specific/flu.html
