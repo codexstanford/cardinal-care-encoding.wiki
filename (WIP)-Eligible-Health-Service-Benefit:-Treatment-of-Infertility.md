@@ -1,5 +1,7 @@
 This page explains coverage for the Treatment of Infertility benefit in the Cardinal Care policy.
 
+Corresponding claim type: fertilityclaim
+
 Sources: 
 * Section **6. Specific Conditions** of the _Eligible health services and exclusions_ section of the Certificate of Coverage. (Pages 62-65)
 * CPB 0327: Infertility
