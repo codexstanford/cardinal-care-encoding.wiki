@@ -1,3 +1,5 @@
+Corresponding claim type: vaccineclaim
+
 This page explains coverage for the Preventive Care Immunizations benefit in the Cardinal Care policy.
 
 Note that when the CDC ACIP guidelines are updated, the updates only apply to Cardinal Care on the first day of the following calendar year. I.e. the encoding of the CDC ACIP guidelines only needs to be updated once annually.
