@@ -8,7 +8,7 @@ Sources:
 * Covid-19 age-related guidelines (as of 01/01/2024)
     * Report in 2023 revoking approval for old formulation and authorizing the updated 2023-2024 formulation: https://www.cdc.gov/mmwr/volumes/72/wr/mm7242e1.htm
     * Not Immunocompromised (Summary infographic): https://www.cdc.gov/vaccines/covid-19/downloads/COVID19-vaccination-recommendations-most-people.pdf
-        * Though these guidelines say they are as of Apil 2024, they are equivalent to the guidelines in the table here, from September 2023: https://www.cdc.gov/mmwr/volumes/72/wr/mm7242e1.htm#T1_down
+        * Though these guidelines say they are as of April 2024, they are equivalent to the guidelines in the table here, from September 2023: https://www.cdc.gov/mmwr/volumes/72/wr/mm7242e1.htm#T1_down
         * Archived in the repo in case the page at the url above is updated. [Archived Version](https://github.com/codexstanford/cardinal-care-encoding/blob/main/External%20Guidelines/CDC%20ACIP/2024/COVID19-vaccination-recommendations-most-people.pdf)
     * Immunocompromised, moderately or severely (Summary infographic): https://www.cdc.gov/vaccines/covid-19/downloads/COVID19-vaccination-recommendations-immunocompromised.pdf
         * Archived in the repo in case the page at the url above is updated. [Archived Version](https://github.com/codexstanford/cardinal-care-encoding/blob/main/External%20Guidelines/CDC%20ACIP/2024/COVID19-vaccination-recommendations-immunocompromised.pdf)
