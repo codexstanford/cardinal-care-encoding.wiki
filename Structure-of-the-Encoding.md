@@ -68,7 +68,7 @@ The general coverage conditions are described below.
 #### beyond_limits
 * **Incomplete Definition - must be fleshed out with coverage-specific rules**
 * beyond_limits(C) is a unary relation that holds of a claim C iff C is regarding a service for which coverage would be beyond the limits defined in the plan's benefit summary for services of that type
-* See C[Coverage-specific Conditions/Rules](#coverage-specific-conditionsrules) for more details.
+* See [Coverage-specific Conditions/Rules](#coverage-specific-conditionsrules) for more details.
 
 #### claim.exclusions
 * **Complete Definition**
