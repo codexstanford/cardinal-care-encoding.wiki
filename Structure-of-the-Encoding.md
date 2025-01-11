@@ -53,22 +53,22 @@ The general coverage conditions are described below.
 #### covered_under_cardinal_care_24_25_benefit
 * **Incomplete Definition - must be fleshed out with coverage-specific rules**
 * covered_under_cardinal_care_24_25_benefit(C, B) is a binary relation that holds of a claim C and a benefit B iff the claim is for an eligible health service that B pertains to, and C meets any additional eligibility requirements from B that pertain to the service that C is regarding  
-* See [Coverage-specific Conditions/Rules](###Structure-of-the-Encoding#coverage-specific-conditionsrules) for more details.
+* See [Coverage-specific Conditions/Rules](#coverage-specific-conditionsrules) for more details.
 
 #### medically_necessary_service
 * **Incomplete Definition - must be fleshed out with coverage-specific rules**
 * medically_necessary_service(C) is a unary relation that holds of a claim C iff the medical necessity requirements are met for the service that C is regarding
-* See Coverage-specific Conditions/Rules for more details.
+* See [Coverage-specific Conditions/Rules](#coverage-specific-conditionsrules) for more details.
 
 #### precertified_if_necessary
 * **Incomplete Definition - must be fleshed out with coverage-specific rules**
 * precertified_if_necessary(C) is a unary relation that holds of a claim C iff C is regarding a service that doesn't require precertification, or C is regarding a service that does require precertification and for which precertification has been received
-* See Coverage-specific Conditions/Rules for more details.
+* See [Coverage-specific Conditions/Rules](#coverage-specific-conditionsrules) for more details.
 
 #### beyond_limits
 * **Incomplete Definition - must be fleshed out with coverage-specific rules**
 * beyond_limits(C) is a unary relation that holds of a claim C iff C is regarding a service for which coverage would be beyond the limits defined in the plan's benefit summary for services of that type
-* See Coverage-specific Conditions/Rules for more details.
+* See C[Coverage-specific Conditions/Rules](#coverage-specific-conditionsrules) for more details.
 
 #### claim.exclusions
 * **Complete Definition**
