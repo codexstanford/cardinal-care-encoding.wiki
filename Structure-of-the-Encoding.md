@@ -94,7 +94,7 @@ The conditions that must have their definitions fleshed out are described below.
 
 #### medically_necessary_service
 * medically_necessary_service(C) is a unary relation that holds of a claim C iff the medical necessity requirements are met for the service that C is regarding
-* Generally, the rules for this relation encode the medical necessity requirements for the service(s) that this coverage is regarding. These requirements can be found in Aetna's CPBs (Clinical Policy Bulletins). The author of the encoding needs to search for which CPB(s) are relevant to the coverage being encoded.
+* Generally, the rules for this relation encode the medical necessity requirements for the service(s) that this coverage is regarding. These requirements can be found in Aetna's CPBs (Clinical Policy Bulletins). The author of the encoding needs to search for which CPB(s) are relevant to the coverage being encoded. That can be done [here](https://www.aetna.com/health-care-professionals/clinical-policy-bulletins.html).
     * **There is one major exception** in the case where the coverage is regarding preventive care services. I.e. the coverage falls under a benefit in section 1 of "Eligible health services and exclusions". 
         * In that case, the encoding need only define that the relation is_preventive_care_service(S) holds of each service S that the coverage pertains to.
         * This is because preventive care services are always considered medically necessary, so the general Cardinal Care rules state that if claim.service_type(C, S) holds of a claim C and a service S, and is_preventive_care_service(S) holds of the service S, then C meets the medical necessity requirements.
