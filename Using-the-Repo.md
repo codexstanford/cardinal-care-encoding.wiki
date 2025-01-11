@@ -41,7 +41,7 @@ To generate these files, do the following:
 1. Ensure the "Consolidate: Include Universal Files" setting for the Epilog extension is false. This will ensure the System-wide files that are referenced when running scripts are not included in the steps that follow.
 2. Navigate to the build.epilogbuild file for the coverage you wish to prepare for deployment. 
     - The file should contain lines specifying versions of the four files above that are to be consolidated, and should specify that the consolidated files should be saved in the Deploy folder for that coverage.
-    - Because the system to which the encodings are deployed is sensitive to the order of the metadata, we consolidate the metadata from the metadata_consolidation_order.metadata file rather than the metadata.metadata file.
+    - Because the system to which the encodings are deployed is sensitive to the order of the metadata, we consolidate the metadata from the metadata_consolidation_order.metadata file rather than from the metadata.metadata file.
     - Because we usually already have versions of the four files in the Deploy folder when we consolidate, we often specify the optional line "overwrite: true", which allows the consolidation command to overwrite the existing files without checking with the user.
 3. Run the "Epilog: Consolidate contents of referenced files" command.
     - The consolidated files should now be in the Deploy folder.
