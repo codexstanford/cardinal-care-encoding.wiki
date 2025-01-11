@@ -53,7 +53,7 @@ The general coverage conditions are described below.
 #### covered_under_cardinal_care_24_25_benefit
 * **Incomplete Definition - must be fleshed out with coverage-specific rules**
 * covered_under_cardinal_care_24_25_benefit(C, B) is a binary relation that holds of a claim C and a benefit B iff the claim is for an eligible health service that B pertains to, and C meets any additional eligibility requirements from B that pertain to the service that C is regarding  
-* See Coverage-specific Conditions/Rules for more details.
+* See [Coverage-specific Conditions/Rules](###Structure-of-the-Encoding#coverage-specific-conditionsrules) for more details.
 
 #### medically_necessary_service
 * **Incomplete Definition - must be fleshed out with coverage-specific rules**
