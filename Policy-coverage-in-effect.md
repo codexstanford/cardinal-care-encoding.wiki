@@ -1,7 +1,7 @@
 Coverage from the policy is in effect in the following circumstances.
 
 ## It starts
-* On the effective date of the policy (09/01/23) if all the following are true
+* On the effective date of the policy (09/01/24) if all the following are true
     * the person enrolled on or before the effective date
     * the person was eligible for health benefits at the time
     * Aetna received their completed enrollment application OR they did not submit a waiver form to waive automatic enrollment in the student plan (the latter applies to Cardinal Care)
@@ -10,9 +10,9 @@ Coverage from the policy is in effect in the following circumstances.
     * the person was eligible for health benefits at the time
     * Aetna received their completed request for enrollment
     * the person paid any required premium contribution (in the case of Cardinal Care, this is just paying the bill to Stanford)
-* On September 1 2023, if enrollment begins in Autumn 2023
-* On January 1 2024, if enrollment begins in Winter 2024
-* On April 1 2024, if enrollment begins in Spring 2024
+* On September 1 2024, if enrollment begins in Autumn 2024
+* On January 1 2025, if enrollment begins in Winter 2025
+* On April 1 2025, if enrollment begins in Spring 2025
 
 
 ## It ends on the date of the first of the following:
@@ -22,9 +22,9 @@ Coverage from the policy is in effect in the following circumstances.
 * On an extended date depending on conditions mentioned on page 107 of the Certificate of Coverage,
     * if the covered student or their dependent(s) are "totally disabled" when coverage ends
     * if the covered student or their dependent(s) are getting inpatient care in a hospital or skilled nursing facility when coverage ends
-* On December 31 2023, if graduating in Autumn 2023, petitioned by December 15, and petition was approved
-* On April 30 2024, if graduating in Winter 2024, petitioned by April 15, and petition was approved
-* On August 31 2024, otherwise.
+* On December 31 2024, if graduating in Autumn 2024, petitioned by December 15, and petition was approved
+* On April 30 2025, if graduating in Winter 2025, petitioned by April 15, and petition was approved
+* On August 31 2025, otherwise.
 
 
 ## Regarding Leaves of Absence [[citation]](https://vaden.stanford.edu/insurance-referral-office/cardinal-care-overview-benefits/enrollment-cardinal-care):
