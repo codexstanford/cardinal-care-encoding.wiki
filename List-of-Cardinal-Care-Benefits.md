@@ -57,7 +57,7 @@ We have not comprehensively checked whether every service/benefit listed in the 
 - Reconstructive surgery and supplies
 	- Though not listed in the 2024-2025 PDBS, also isn't listed in the 2023-2024 PDBS.
 - Transplant services
-- Treatment of Infertility
+- [Treatment of Infertility](https://github.com/codexstanford/cardinal-care-encoding/wiki/Benefit-%E2%80%90-Treatment-of-Infertility)
 - Outpatient diagnostic testing
 - Chemotherapy
 - Gene-based, cellular and other innovative therapies (GCIT)
