@@ -12,7 +12,7 @@ We have not comprehensively checked whether every service/benefit listed in the 
 
 # Benefits list
 - Routine physical exams
-- Preventive care immunizations
+- [Preventive care immunizations](https://github.com/codexstanford/cardinal-care-encoding/wiki/Benefit-%E2%80%90-Preventive-Care-Immunizations)
 - Routine gynecological exams
 - Preventive screening and counseling services
 - Routine cancer screenings
