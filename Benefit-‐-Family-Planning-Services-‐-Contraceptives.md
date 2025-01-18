@@ -5,7 +5,7 @@
 
 This benefit was encoded based on the 2023-2024 Certificate of Coverage, which separated out female contraceptives. That portion has been encoded, but the additional "other" family planning services that fall under this benefit in the 2023-2024 PDBS have not been. And female voluntary sterilization was not encoded.
 
-May ultimately be best represented as three coverages.
+Ultimately, may be best represented as three coverages.
 
 ## Referenced Documents
 * 2023-2024_complete.pdf - [Link to live document](https://www.aetnastudenthealth.com/schools/stanfordu/masterpolicy2324.pdf)
