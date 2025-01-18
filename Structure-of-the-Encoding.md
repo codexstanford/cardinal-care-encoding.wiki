@@ -40,7 +40,7 @@ The general coverage conditions are described below.
     * either 
         * be for a service that doesn't require precertification, or 
         * be for a service that does require precertification and for which precertification has been received
-    * not be for a service for which coverage would be beyond the limits defined in the plan's benefit summary
+    * not be for a service for which coverage would be beyond the limits defined in the plan's benefit summary/Schedule of Benefits
     * not have any applicable general exclusions
 
 #### service_received_at_valid_provider
@@ -67,7 +67,7 @@ The general coverage conditions are described below.
 
 #### beyond_limits
 * **Incomplete Definition - must be fleshed out with coverage-specific rules**
-* beyond_limits(C) is a unary relation that holds of a claim C iff C is regarding a service for which coverage would be beyond the limits defined in the plan's benefit summary for services of that type
+* beyond_limits(C) is a unary relation that holds of a claim C iff C is regarding a service for which coverage would be beyond the limits defined in the plan's benefit summary/Schedule of Benefits for services of that type
 * See [Coverage-specific Conditions/Rules](#coverage-specific-conditionsrules) for more details.
 
 #### claim.exclusions
@@ -109,6 +109,6 @@ The conditions that must have their definitions fleshed out are described below.
         * Or, in the case that precertification isn't required for any services that the coverage pertains to, the rules should define that precertified_if_necessary(C) holds of all claims with type equal to the coverage being defined. (For an example of this, see the encodings of the immunization coverages.)
 
 #### beyond_limits
-* beyond_limits(C) is a unary relation that holds of a claim C iff C is regarding a service for which coverage would be beyond the limits defined in the plan's benefit summary for services of that type
+* beyond_limits(C) is a unary relation that holds of a claim C iff C is regarding a service for which coverage would be beyond the limits defined in the plan's benefit summary/Schedule of Benefits for services of that type
 * The rules for this relation encode the limits on coverage that are present in the summary of benefits for the services that the coverage pertains to. 
     * Many coverages have no relevant limits. In that case, no coverage-specific rules need be written for this relation.
