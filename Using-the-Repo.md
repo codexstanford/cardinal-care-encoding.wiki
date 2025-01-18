@@ -11,6 +11,8 @@ In either case, this repo is designed to be used with the [VSCode/Cursor extensi
 
 If you have questions about how to use the .epilogscript and .epilogbuild file types, see the documentation on the [page for the extension](https://marketplace.visualstudio.com/items?itemName=prestonj-epilog.epilog).
 
+It may be worth becoming familiar with the [structure of the repo](https://github.com/codexstanford/cardinal-care-encoding/wiki/Structure-of-the-Repo).
+
 For instructions specific to each use case, see below.
 
 ## Testing a coverage encoding
