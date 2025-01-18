@@ -1,5 +1,5 @@
 # How is the repo structured?
-The repo has two primary components: (1) the encoding and (2) the reference documents from which the encoding is derived. A diagram of the repo's directory structure is below, with a small number of notes.
+The repo has two primary components: (1) the encoding and (2) the reference documents from which the encoding is derived. A diagram of the repo's directory structure is below, with a few small notes.
 
 ### Diagram
 ```
