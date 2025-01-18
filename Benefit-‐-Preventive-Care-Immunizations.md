@@ -1,7 +1,7 @@
 ## Comprising Coverages
 * covid_vaccine_coverage
 * flu_vaccine_coverage
-* **additional, missing coverages**
+* **additional, missing coverages for other immunizations**
 
 ## Referenced Documents
 * 2023-2024_complete.pdf - [Link to live document](https://www.aetnastudenthealth.com/schools/stanfordu/masterpolicy2324.pdf)
