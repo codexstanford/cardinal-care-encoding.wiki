@@ -19,7 +19,7 @@ We have not comprehensively checked whether every service/benefit listed in the 
 - Prenatal care
 - Comprehensive lactation support and counseling services
 - Breast feeding durable medical equipment
-- Family planning services – contraceptives
+- [Family Planning Services – Contraceptives](https://github.com/codexstanford/cardinal-care-encoding/wiki/Benefit-%E2%80%90-Family-Planning-Services-%E2%80%90-Contraceptives)
 	- This name is from the 2024-2025 PDBS. Covers both **Family planning services – female contraceptives** and **Family planning services – other** from the 2023-2024 Certificate of Coverage. 
 - Physician and specialist services (non-surgical and non-preventive)
 - Allergy testing and treatment
