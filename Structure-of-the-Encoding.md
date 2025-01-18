@@ -110,5 +110,5 @@ The conditions that must have their definitions fleshed out are described below.
 
 #### beyond_limits
 * beyond_limits(C) is a unary relation that holds of a claim C iff C is regarding a service for which coverage would be beyond the limits defined in the plan's benefit summary/Schedule of Benefits for services of that type
-* The rules for this relation encode the limits on coverage that are present in the summary of benefits for the services that the coverage pertains to. 
+* The rules for this relation encode the limits on coverage that are present in the plan's benefit summary/Schedule of Benefits for the services that the coverage pertains to. 
     * Many coverages have no relevant limits. In that case, no coverage-specific rules need be written for this relation.
