@@ -2,7 +2,9 @@ Before contributing to the encoding, we recommend reading the following pages:
 * [Using the Repo](https://github.com/codexstanford/cardinal-care-encoding/wiki/Using-the-Repo)
 * [Structure of the Encoding](https://github.com/codexstanford/cardinal-care-encoding/wiki/Structure-of-the-Encoding)
 * [Structure of the Repo](https://github.com/codexstanford/cardinal-care-encoding/wiki/Structure-of-the-Repo)
-    * **It is very important that contributors understand the structure of the repo.** Fortunately, one can understand most of what's necessary by examining the directory structure and existing files for coverages that are already present.
+
+
+**It is very important that contributors understand the structure of the encoding and the repo.** Fortunately, one can understand most of what's necessary by examining the directory structure and files for existing coverages.
 
 ## Adding and updating coverage encodings
 
